@@ -9,6 +9,11 @@ int main() {
     scanf("%d", &n);
 
     printf("Enter elements:\n");
+    
+    if (n < 1 || n > 100) {
+        printf("Invalid array size");
+        return 1;
+    }
 
     for (i = 0; i < n; i++) {
         scanf("%d", &arr[i]);
