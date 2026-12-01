@@ -11,7 +11,7 @@ int main() {
         for(int i = 1 ; i <= n ; i++){
             fact *= i;
         }
-        printf("FACTORIAL OF THE NUMBER IS %lld" , fact);
+        printf("FACTORIAL OF THE NUMBER IS %llu", fact);
     }
     
     else{
