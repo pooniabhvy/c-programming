@@ -6,7 +6,10 @@ int main() {
     int found = 0;
 
     printf("Enter number of elements: ");
-    scanf("%d", &n);
+    if (scanf("%d", &n) != 1 || n < 1 || n > 100) {
+        printf("Invalid array size!\n");
+        return 1;
+    }
 
     printf("Enter elements:\n");
     
@@ -15,8 +18,13 @@ int main() {
         return 1;
     }
 
-    for (i = 0; i < n; i++) {
-        scanf("%d", &arr[i]);
+    for (int i = 0; i < n; i++) {
+        printf("Enter element %d: ", i + 1);
+
+        if (scanf("%d", &arr[i]) != 1) {
+            printf("Invalid input!\n");
+            return 1;
+        }
     }
 
     printf("Enter element to search: ");
